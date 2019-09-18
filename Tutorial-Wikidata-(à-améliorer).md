@@ -23,6 +23,8 @@ Statements :  taxon name (nom de l’espèce en latin, référence scientifique)
 
 Dans la partie “Identifiers”, la propriété “CITES Species+ ID” avait déjà été crée. 
 
+## Rajouter de nouveaux statements et faire correspondre les données
+
 Afin de savoir dans quel pays proviennent les espèces et quel est leur statut juridique de protection, et d'autres informations utiles, on pourrait ajouter d’autres propriétés comme : le statut juridique CITES (les annexes), la couverture Pays, une photo s'il n'y en n'a pas déjà. (Pour cela il faut que ces données - par exemple, les photos - aient une licence ouverte domaine public.) 
 
 > Dans notre cas, nous disposons de plusieurs fichiers contenant des information sur les espèces CITES, mais ils ne sont pas en usage libre. (la base Species+) 
