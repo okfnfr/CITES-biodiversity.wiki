@@ -40,3 +40,6 @@ Cette correspondance est réalisée grâce à un outil appelé “Mix & Match”
 
 ### Mix'n'match catalogue ID : 364
 [identifiers for taxons in the CITES Species+ database](https://tools.wmflabs.org/mix-n-match/#/catalog/364) 
+
+### Sparql 
+http://tinyurl.com/h589574
