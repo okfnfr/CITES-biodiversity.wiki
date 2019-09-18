@@ -7,25 +7,6 @@ En France, c’est le Ministère des Affaires Étrangères qui coordonne la lutt
 
 > L’objectif de la CITES est de garantir que le commerce international des animaux et plantes, vivants ou morts, ainsi que de leurs parties et de leurs produits dérivés ne nuise pas à la conservation de la biodiversité et repose sur une utilisation durable des espèces sauvages.
 
-## Développement d’outils et applications numériques
-Nous avons réalisé l’année dernière un prototype d’application web permettant d’effectuer une recherche très basique dans une base de données limitées à une centaine d’espèces : http://cites.okfn.fr/en/home/ 
-
-Outre le fait que l’application soit une bêta, il apparaît clairement que les données alimentant les fiches individuelles des espèces sélectionnées sont limitées en information. 
-
-Si des bénévoles sont plus intéressés par une amélioration du développement de la plateforme que par la manipulation des données et la constitution d’une base de données, nous sommes évidemment preneur. Idéalement une équipe avec plusieurs profils pourrait travailler en parallèle. 
-
-## Objectifs à 3 mois
-* Contribuer à Wikidata en améliorant les données sur les espèces avec les informations CITES comprenant les noms et familles de taxons, catégories, statut juridique cites, pays d’origine.. 
-* Améliorer notre prototype avec des fiches espèces plus fournies (Voir l’annexe sur les fiches Taxon existantes)
-
-## Perspectives
-Le projet est soutenu par le Ministère de l’Europe et des Affaires Étrangères qui s’est engagé à en faire la promotion et le porter à la connaissance de toute organisation ou structure susceptible de le faire avancer. Nous pouvons envisager à l’issue des 3 mois une présentation du résultat de notre travail au Ministère et aux autres partenaires 
-
-Le Ministère facilite également la prise de contacts avec les partenaires originaux du projet : le Muséum national d’Histoire Naturelle, les douanes (DGDDI), le secrétariat CITES basé à Genève et l’UNEP-WCMC basé à Cambridge et qui gère la base Species+. 
-
-Enfin, des contacts ont été pris pour une collaboration avec des partenaires au Royaume Uni, notamment [Open Data Institute](https://theodi.org) et [WildLabs](https://www.wildlabs.net/).
-
-
 Les peines applicables en cas d’absence des permis ou certificats requis par la réglementation CITES ou en cas d’infractions commises vont de 2 ans d’emprisonnement et une amende de 150 000 euros à 7 ans d’emprisonnement en cas de délit en bande organisée.
  
 Ces sanctions peuvent varient selon le degré d’extinction ou de vulnérabilité des espèces, ainsi qu’en fonction de leur provenance géographique, et des règlementations en vigueur dans le territoire d’importation (UE, France, Cameroun, etc..) 
@@ -55,3 +36,20 @@ Ci-dessous un exemple de requête Wikidata sur les identifiants CITES illustrant
 
 _Cliquer sur le lien suivant http://tinyurl.com/h589574 puis sur sur ‘run’ pour voir le résultat vous même_
 
+## Développement d’outils et applications numériques
+Nous avons réalisé l’année dernière un prototype d’application web permettant d’effectuer une recherche très basique dans une base de données limitées à une centaine d’espèces : http://cites.okfn.fr/en/home/ 
+
+Outre le fait que l’application soit une bêta, il apparaît clairement que les données alimentant les fiches individuelles des espèces sélectionnées sont limitées en information. 
+
+Si des bénévoles sont plus intéressés par une amélioration du développement de la plateforme que par la manipulation des données et la constitution d’une base de données, nous sommes évidemment preneur. Idéalement une équipe avec plusieurs profils pourrait travailler en parallèle. 
+
+## Objectifs à 3 mois
+* Contribuer à Wikidata en améliorant les données sur les espèces avec les informations CITES comprenant les noms et familles de taxons, catégories, statut juridique cites, pays d’origine.. 
+* Améliorer notre prototype avec des fiches espèces plus fournies (Voir l’annexe sur les fiches Taxon existantes)
+
+## Perspectives
+Le projet est soutenu par le Ministère de l’Europe et des Affaires Étrangères qui s’est engagé à en faire la promotion et le porter à la connaissance de toute organisation ou structure susceptible de le faire avancer. Nous pouvons envisager à l’issue des 3 mois une présentation du résultat de notre travail au Ministère et aux autres partenaires 
+
+Le Ministère facilite également la prise de contacts avec les partenaires originaux du projet : le Muséum national d’Histoire Naturelle, les douanes (DGDDI), le secrétariat CITES basé à Genève et l’UNEP-WCMC basé à Cambridge et qui gère la base Species+. 
+
+Enfin, des contacts ont été pris pour une collaboration avec des partenaires au Royaume Uni, notamment [Open Data Institute](https://theodi.org) et [WildLabs](https://www.wildlabs.net/).
