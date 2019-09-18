@@ -22,6 +22,7 @@ Statements :  taxon name (nom de l’espèce en latin, référence scientifique)
 → Les utilisateurs de Wikidata ont la possibilité de créer de nouvelles propriétés mais leur validation doit être validée par la communauté WikiData. Cela n’est pas immédiat et peut prendre quelques jours.
 
 Dans la partie “Identifiers”, la propriété “CITES Species+ ID” avait déjà été crée. 
+![ID Cites](https://github.com/okfnfr/CITES-biodiversity/blob/master/img/ID_CITES_documentation.png)
 
 ## Rajouter de nouveaux statements et faire correspondre les données
 
@@ -40,6 +41,8 @@ Cette correspondance est réalisée grâce à un outil appelé “Mix & Match”
 
 ### Mix'n'match catalogue ID : 364
 [identifiers for taxons in the CITES Species+ database](https://tools.wmflabs.org/mix-n-match/#/catalog/364) 
+
+![mix and match cites ID](https://github.com/okfnfr/CITES-biodiversity/blob/master/img/Mix_and_match_identifier.png)
 
 ### Sparql 
 http://tinyurl.com/h589574
