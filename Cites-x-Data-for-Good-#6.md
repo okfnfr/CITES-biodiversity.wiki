@@ -25,9 +25,9 @@ L’objectif est à la fois de :
 * Pouvoir mieux informer les différents intervenants dans la lutte contre le trafic, notamment les autorités de contrôle, les acteurs institutionnels, associatifs, mais également la communauté scientifique.
 
 ## Les données
-Il existe déjà un grand nombre d’informations sur la protection des espèces menacées, notamment **le registre Species+** qui répertorie les espèces et leur statut juridique par pays. Cependant, ce registre est plutôt destiné aux experts, moins aux agents de contrôle ou aux acteurs du commerce, et n’a pas pour fonction l’identification d’une espèce. 
+Il existe déjà un grand nombre d’informations sur la protection des espèces menacées, notamment **[le registre Species+](https://speciesplus.net/)** qui répertorie les espèces et leur statut juridique par pays. Cependant, ce registre est plutôt destiné aux experts, moins aux agents de contrôle ou aux acteurs du commerce, et n’a pas pour fonction l’identification d’une espèce. 
 
-Cette base de données est téléchargeable mais disponible dans une licence non commerciale ce qui empêche son versement sur les bases wiki commons par exemple. Elle dispose par ailleurs d’une API publique.
+Cette base de données est téléchargeable mais disponible dans une licence non commerciale ce qui empêche son versement sur les bases wiki commons par exemple. Elle dispose par ailleurs d’une API publique : https://api.speciesplus.net/documentation 
  
 Le résultat de notre action sur Wikidata: nous avons ajouté environ 21 000 espèces répertoriées dans la base CITES sur la base de données communes wikidata en leur ajoutant l’identifiant “cites”, ce qui est une première étape pour ensuite associer d’autres données telles que le statut juridique, les pays, les sanctions encourues, etc. 
 
