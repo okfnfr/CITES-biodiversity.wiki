@@ -34,5 +34,5 @@ Le résultat de notre action sur Wikidata: nous avons ajouté environ 21 000 esp
 
 Ci-dessous un exemple de requête Wikidata sur les identifiants CITES illustrant l’hétérogénéité des illustrations.
 
-_Cliquer sur le lien suivant http://tinyurl.com/h589574 puis sur sur ‘run’ pour voir le résultat vous même. _
+_Cliquer sur le lien suivant http://tinyurl.com/h589574 puis sur sur ‘run’ pour voir le résultat vous même_
 
