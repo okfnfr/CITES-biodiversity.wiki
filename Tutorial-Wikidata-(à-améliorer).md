@@ -44,6 +44,8 @@ Cette correspondance est réalisée grâce à un outil appelé “Mix & Match”
 ### Sparql 
 http://tinyurl.com/h589574
 
+![Wikidata Sparql query](https://github.com/okfnfr/CITES-biodiversity/blob/master/img/Wikidata_Query.png)
+
 `SELECT ?item ?itemLabel ?nomSc ?image ?idCITES
 WHERE {
   ?item wdt:P2040 ?idCITES .
