@@ -1,33 +1,34 @@
-2019-09-25
+## CR du 2019-09-25
 
-Daniela: 
+_Daniela_
 
-1. Essai d’insertion de CITES Species+ ID, mais conflit entre les espèces synonymes. 
+### 1. Premier essai d’insertion d'espèces CITES dans Wikidata 
 
-Species+: 
+- À partir de l'ID Species+ 
+- Conflit entre les espèces synonymes. 
+
+#### Exemple, sur Species+: 
 
 https://speciesplus.net/#/taxon_concepts/6046/legal
 Species : Phoenicopterus ruber
 SYNONYMS : Phoenicopterus roseus Pallas, 1811
 
-Wikidata: 
-
-Greater Flamingo (Q179863)
+#### Sur Wikidata: 
+**Greater Flamingo (Q179863)**
 https://www.wikidata.org/wiki/Q179863
 Species : Phoenicopterus roseus
 Ajouté: 
 CITES Species+ ID : 6046
 
 Suivi de conflit avec:
-Flamant des Caraïbes(Q208004)
+**Flamant des Caraïbes(Q208004)**
 https://www.wikidata.org/wiki/Q208004
 Species : Phoenicopterus ruber
 
-CITES Species+ ID : 6046 supprimé de Phoenicopterus roseus, Greater Flamingo (Q179863). 
+--> CITES Species+ ID : 6046 supprimé de Phoenicopterus roseus, Greater Flamingo (Q179863). 
 
+### 2. Extraction des données à partir de l'API de wikidata
 
-2. Création de Issue dans Github
-
-API : Extraction des données des espèces Wikidata vers app web #7: 
-1er test: espèces et statut juridique CITES Species+ ID
-Tenir Ien Tcho au courant pour aide.
+- Création de [l'issue #7](https://github.com/okfnfr/CITES-biodiversity/issues/7)
+- 1er test: espèces et statut juridique CITES Species+ ID
+- Tenir Ien Tcho au courant pour aide.
