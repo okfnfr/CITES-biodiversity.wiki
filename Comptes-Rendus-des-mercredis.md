@@ -5,7 +5,8 @@ _Daniela_
 ### 1. 1er test Extraction des données à partir de l'API de wikidata: 
 https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835
 
-### 2. Démarrer tests API dans Ruby on Rails web app. Faire un compte-rendu lundi avec l'avancement et les difficultés. 
+### 2. Démarrer tests API dans Ruby on Rails web app. 
+Faire un compte-rendu lundi avec l'avancement et les difficultés. 
 
 ## CR du 2019-09-25
 
