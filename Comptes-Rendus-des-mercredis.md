@@ -1,3 +1,12 @@
+## CR du 2019-10-02
+
+_Daniela_
+
+1er test Extraction des données à partir de l'API de wikidata: 
+https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835
+
+Démarrer tests API dans Ruby on Rails webapp. Daire un compte-rendu lundi avec avancement et difficultés. 
+
 ## CR du 2019-09-25
 
 _Daniela_
