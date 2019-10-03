@@ -1,29 +1,70 @@
-## CR du 2019-10-02
+## Bienvenue dans la page de suivi des comptes-rendus des réunions hebdomadaires
 
-_Daniela_
+Cette page liste le CR de chaque réunion, les décisions prises, les infos partagées, les personnes présentes et les to-do. 
+Chaque personne est responsable d'y inscrire son propre compte-rendu du travail réalisé dans la semaine, des to-do en cours. 
+Il est possible de s'inspirer des catégories suivantes pour noter ses actions : 
 
-### 1. 1er test Extraction des données à partir de l'API de wikidata: 
-https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835
+:blue_book: Agenda   
+:thumbsup: Decision   
+✅ : Done   
+:exclamation: Info    
+💡 Idea   
+:pencil2: To-do
 
-### 2. Démarrer tests API dans Ruby on Rails web app. 
-Faire un compte-rendu lundi avec l'avancement et les difficultés. 
+En savoir plus sur : 
+Le [langage Mardown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) à utiliser
+La [liste des emojis](https://gist.github.com/rxaviers/7360908)
+
+## CR de la réunion du 2019-10-02
+Présentes : Marine / Cécile / Daniela 
+
+Rappel pour la prochaine session du mercredi 9 octobre au LLL :    
+➡️ **Chaque équipe doit présenter un point d'étape de 3 minutes**.
+* Où on en est
+* Les difficultés rencontrées
+* De quoi on aurait besoin pour avancer
+* La prochaine étape
+
+:dart: Le 17 décembre, chaque équipe présentera sa réalisation   
+**Pour nous, cela signifierait idéalement** : 
+
+- Avoir crée le statut CITES dans Wikidata
+- Avoir réalisé la correspondance avec la base Species+
+- Avoir ajouté dans Wikicommons des photos d'espèces 
+- Avoir réalisé un prototype d'interface web avec moteur de recherche textuelle
+- Avoir réalisé une fiche taxon améliorée
+
+#### :pencil2: To-do Marine 
+* Tester Open Refine 
+
+#### :pencil2: To-do Cécile : 
+* Faire une proposition d’éléments à présenter lors du point d'étape du mercredi 9
+
+#### :exclamation: Information partagée sur le projet Douanes   
+* Slides de mockup d'un projet d'application de reconnaissance d'espèces. ( _voir sur le Drive_ ) 
+
+#### ✅Daniela : 1er test Extraction des données à partir de l'API de wikidata     
+* Voir l'[issue #7](https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835)
+
+#### :pencil2: To-do Daniela : Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
+* Faire un compte-rendu lundi avec l'avancement et les difficultés. 
 
 ## CR du 2019-09-25
 
 _Daniela_
 
-### 1. Premier essai d’insertion d'espèces CITES dans Wikidata 
+#### 1. Premier essai d’insertion d'espèces CITES dans Wikidata 
 
 - À partir de l'ID Species+ 
 - Conflit entre les espèces synonymes. 
 
-#### Exemple, sur Species+: 
+**Exemple sur Species+** : 
 
 https://speciesplus.net/#/taxon_concepts/6046/legal
 Species : Phoenicopterus ruber
 SYNONYMS : Phoenicopterus roseus Pallas, 1811
 
-#### Sur Wikidata: 
+**Sur Wikidata** : 
 **Greater Flamingo (Q179863)**
 https://www.wikidata.org/wiki/Q179863
 Species : Phoenicopterus roseus
@@ -37,7 +78,7 @@ Species : Phoenicopterus ruber
 
 --> CITES Species+ ID : 6046 supprimé de Phoenicopterus roseus, Greater Flamingo (Q179863). 
 
-### 2. Extraction des données à partir de l'API de wikidata
+#### 2. Extraction des données à partir de l'API de wikidata
 
 - Création de [l'issue #7](https://github.com/okfnfr/CITES-biodiversity/issues/7)
 - 1er test: espèces et statut juridique CITES Species+ ID
