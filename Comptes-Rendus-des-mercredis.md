@@ -43,10 +43,11 @@ Rappel pour la prochaine session du mercredi 9 octobre au LLL :
 #### :exclamation: Information partagée sur le projet Douanes   
 * Slides de mockup d'un projet d'application de reconnaissance d'espèces. ( _voir sur le Drive_ ) 
 
-#### ✅Daniela : 1er test Extraction des données à partir de l'API de wikidata     
-* Voir l'[issue #7](https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835)
+#### ✅Daniela : Extraction des données à partir de l'API de wikidata     
+* Voir l'[issue #7 - Résultat des requêtes](https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835)
 
-#### :pencil2: To-do Daniela : Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
+#### :pencil2: To-do Daniela   
+* Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
 * Faire un compte-rendu lundi avec l'avancement et les difficultés. 
 
 ## CR du 2019-09-25
