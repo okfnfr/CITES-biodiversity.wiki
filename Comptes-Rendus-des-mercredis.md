@@ -11,9 +11,9 @@ Il est possible de s'inspirer des catégories suivantes pour noter ses actions :
 💡 Idea   
 :pencil2: To-do
 
-En savoir plus sur : 
-Le [langage Mardown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) à utiliser
-La [liste des emojis](https://gist.github.com/rxaviers/7360908)
+En savoir plus sur :    
+* Le [langage Mardown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) à utiliser
+* La [liste des emojis](https://gist.github.com/rxaviers/7360908)
 
 ## CR de la réunion du 2019-10-02
 Présentes : Marine / Cécile / Daniela 
@@ -50,12 +50,11 @@ Rappel pour la prochaine session du mercredi 9 octobre au LLL :
 * Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
 * Faire un compte-rendu lundi avec l'avancement et les difficultés. 
 
-## CR du 2019-09-25
+## CR de la réunion du 2019-09-25
+Présent.e.s : Ien-cho / Marine / Cécile / Daniela 
 
-_Daniela_
-
-#### 1. Premier essai d’insertion d'espèces CITES dans Wikidata 
-
+#### ✅Daniela
+* Premier essai d’insertion d'espèces CITES dans Wikidata 
 - À partir de l'ID Species+ 
 - Conflit entre les espèces synonymes. 
 
@@ -79,7 +78,7 @@ Species : Phoenicopterus ruber
 
 --> CITES Species+ ID : 6046 supprimé de Phoenicopterus roseus, Greater Flamingo (Q179863). 
 
-#### 2. Extraction des données à partir de l'API de wikidata
+#### ✅Daniela : Extraction des données à partir de l'API de wikidata
 
 - Création de [l'issue #7](https://github.com/okfnfr/CITES-biodiversity/issues/7)
 - 1er test: espèces et statut juridique CITES Species+ ID
