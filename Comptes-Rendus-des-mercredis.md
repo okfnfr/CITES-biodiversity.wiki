@@ -35,6 +35,7 @@ Rappel pour la prochaine session du mercredi 9 octobre au LLL :
 - Avoir réalisé une fiche taxon améliorée
 
 #### :pencil2: To-do Marine 
+* Avancer sur l'issue "Ajout des ID CITES dans Wikidata" : à partir des recherches de IenTcho (query sparql) identifier et déposer sur le Github la liste des espèces qui ont une fiche Wikidata mais dont le statement Id Cites est manquant. 
 * Tester Open Refine 
 
 #### :pencil2: To-do Cécile : 
@@ -42,6 +43,8 @@ Rappel pour la prochaine session du mercredi 9 octobre au LLL :
 
 #### :exclamation: Information partagée sur le projet Douanes   
 * Slides de mockup d'un projet d'application de reconnaissance d'espèces. ( _voir sur le Drive_ ) 
+Ce projet peut nous aider à penser l’organisation / la visualisation des données sur le site CITES. http://cites.okfn.fr/en/home/ 
+Pour information, un membre de la communauté Dataforgood ayant des compétences en UX souhaite intégrer le projet courant octobre pour nous aider sur cet aspect expérience utilisateur. 
 
 #### ✅Daniela : Extraction des données à partir de l'API de wikidata     
 * Voir l'[issue #7 - Résultat des requêtes](https://github.com/okfnfr/CITES-biodiversity/issues/7#issuecomment-537644835)
