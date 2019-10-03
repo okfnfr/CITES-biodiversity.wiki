@@ -51,7 +51,7 @@ Rappel pour la prochaine session du mercredi 9 octobre au LLL :
 * Faire un compte-rendu lundi avec l'avancement et les difficultés. 
 
 ## CR de la réunion du 2019-09-25
-Présent.e.s : Ien-cho / Marine / Cécile / Daniela 
+Présent.e.s : IenTcho / Marine / Cécile / Daniela 
 
 #### ✅Daniela
 * Premier essai d’insertion d'espèces CITES dans Wikidata 
