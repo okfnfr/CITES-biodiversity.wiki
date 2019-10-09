@@ -2,7 +2,7 @@
 [identifiers for taxons in the CITES Species+ database](https://tools.wmflabs.org/mix-n-match/#/catalog/364) 
 
 
-### Wikidata Properties qui nous intéressent :
+### Wikidata Properties
 | Property | Description | Wikidata Page |
 |--------|-----------|----|
 | P2040 | CITES Species+ ID | https://www.wikidata.org/wiki/Property:P2040
