@@ -15,14 +15,15 @@ En savoir plus sur :
 * Le [langage Mardown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) à utiliser
 * La [liste des emojis](https://gist.github.com/rxaviers/7360908)
 
-2019-10-07
+2019-10-08
 #### :pencil2: To-do Daniela   
 * Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
-* Faire un compte-rendu lundi avec l'avancement et les difficultés. 
-j’ai essayé d’utiliser l’api dans une web app rails sans succès pour le moment. Ci-dessous l'erreur que j'ai eu: 
+* Faire un compte-rendu lundi avec l'avancement et les difficultés.
+
+J’ai essayé d’utiliser l’api dans une web app rails sans succès pour le moment. Ci-dessous l'erreur que j'ai eu: 
 "rails aborted!
 OpenURI::HTTPError: 403 Please identify your user agent, see https://meta.wikimedia.org/wiki/User-Agent_policy"
-A voir si on croise ce soir un dév qui pourra nous aider avec ce point: nous avons besoin d'un User-Agent header, mais je ne vois pas comment le faire.  
+A voir si on croise ce soir un développeur qui pourra nous aider avec ce point: nous avons besoin d'un User-Agent header, mais je ne vois pas comment le faire.  
 
 ## CR de la réunion du 2019-10-02
 Présentes : Marine / Cécile / Daniela 
