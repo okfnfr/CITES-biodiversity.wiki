@@ -1,6 +1,14 @@
-# Développement des requêtes SPARQL pour le projet CITES
+# Développement des requêtes SPARQL
+
+Voici les résultats d'une éxploration des données sur Wikidata pour le projet CITES.  
+On utilise le language SPARQL pour faire des requêtes sur cette base.
 
 ## Ressources
+
+**Wikidata Query Service**  
+(Interface interactive de requêtage sur Wikidata)    
+https://query.wikidata.org/
+* la requête saisie dans la fenêtre interactive est ensuite encodé dans l'url qui peut être ensuite sauvegardé, ou bien transformé pour renvoyer les résultats en format JSON.
 
 **SPARQL in 11 minutes** (très bonne intro) :  
 https://www.youtube.com/watch?v=FvGndkpa4K0
@@ -44,3 +52,18 @@ Notes :
 * "taxon rank = Q7432" corréspond à une espèce  
 * la requête extrait les noms communs uniquement en anglais ou en français s'ils existent 
 * en générale, il faut préférer le nom scientifique pour faire des recherches sur internet
+
+### Combien d'items ayant un ID CITES manquent des photos?  
+Cliquer ici : https://tinyurl.com/y2qp77ao
+```
+SELECT (COUNT( DISTINCT ?item) as ?count) 
+WHERE {
+ ?item wdt:P2040 ?idCITES .
+ ?item wdt:P225 ?nomScientific .
+  
+ OPTIONAL { ?item wdt:P18 ?image . }
+ 
+ FILTER ( ! BOUND(?image) || isBlank(?image)) 
+} 
+```
+Réponse : 11 901 au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
