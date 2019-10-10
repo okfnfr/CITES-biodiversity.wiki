@@ -15,7 +15,7 @@ https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
 
 
 ### Afficher les espèces ayant un ID CITES mais sans aucune image associée
-Hyperlien pour faire éxecuter : https://tinyurl.com/y2tr4lxz
+Ouvrir la requête ici : https://tinyurl.com/y2tr4lxz
 ```
 SELECT ?idCITES ?item ?itemLabel ?taxonRank ?nomScientific ?taxonCommonName ?taxonCommonName_lang ?image
 WHERE {
@@ -38,9 +38,9 @@ ORDER BY ASC (?idCITES)
 LIMIT 200
 ```
 Notes :
-* il faut préférer le nom scientifique pour faire des recherches internet
 * la requête affiche aussi les noms communs, s'ils existent (mais il faut vérifier pour chaque cas si le nom commun précise uniquement une espèce ou plusieurs ..)
 * la variable, `itemLabel`, représente l'intitulé d'une fiche espèce dans Wikidata (l'étiquette de l'item).  À mon avis, il ne faut pas utiliser `itemLabel` pour faire des recherches car éventuellement moins exacte
 * un ID CITES peut apparaître plusieurs fois dans les résultats s'il possède plusieurs noms communs (`taxonCommonName`).
 * "taxon rank = Q7432" corréspond à une espèce  
 * la requête extrait les noms communs uniquement en anglais ou en français s'ils existent 
+* en générale, il faut préférer le nom scientifique pour faire des recherches sur internet
