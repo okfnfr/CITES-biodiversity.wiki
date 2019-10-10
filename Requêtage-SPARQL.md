@@ -23,7 +23,6 @@ https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
 
 
 ### Afficher les espèces ayant un ID CITES mais sans aucune image associée
-Ouvrir la requête ici : https://tinyurl.com/y2tr4lxz
 ```
 SELECT ?idCITES ?item ?itemLabel ?taxonRank ?nomScientific ?taxonCommonName ?taxonCommonName_lang ?image
 WHERE {
@@ -45,6 +44,7 @@ WHERE {
 ORDER BY ASC (?idCITES)
 LIMIT 200
 ```
+Ouvrir la requête ici : https://tinyurl.com/y2tr4lxz  
 Notes :
 * la requête affiche aussi les noms communs, s'ils existent (mais il faut vérifier pour chaque cas si le nom commun précise uniquement une espèce ou plusieurs ..)
 * la variable, `itemLabel`, représente l'intitulé d'une fiche espèce dans Wikidata (l'étiquette de l'item).  À mon avis, il ne faut pas utiliser `itemLabel` pour faire des recherches car éventuellement moins exacte
@@ -54,7 +54,6 @@ Notes :
 * en générale, il faut préférer le nom scientifique pour faire des recherches sur internet
 
 ### Combien d'items ayant un ID CITES manquent des photos?  
-Cliquer ici : https://tinyurl.com/y2qp77ao
 ```
 SELECT (COUNT( DISTINCT ?item) as ?count) 
 WHERE {
@@ -66,4 +65,5 @@ WHERE {
  FILTER ( ! BOUND(?image) || isBlank(?image)) 
 } 
 ```
-Réponse : 11 901 au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
+Ouvrir la requête ici : https://tinyurl.com/y2qp77ao  
+Réponse : **11 901** au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
