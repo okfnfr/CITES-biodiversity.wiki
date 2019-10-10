@@ -19,10 +19,48 @@ http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf
 **Wikidata:SPARQL tutorial**  
 https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
 
+**Exemple d'un `item` Wikidata ayant un ID CITES**  
+Giant Panda : https://www.wikidata.org/wiki/Q33602
+
 ## Requêtes Utiles
 
+Dans les exemples dessous, retirer la ligne `LIMIT 200` pour afficher les résultats complets.  
+
+### Trouver tous les taxons ayant un ID CITES en Wikidata
+Cliquer [**ici**](https://tinyurl.com/y3yqkm2r) pour exécuter
+```
+SELECT ?idCITES ?item ?itemLabel ?nomSc ?taxonRank 
+WHERE {
+  ?item wdt:P2040 ?idCITES .
+  ?item wdt:P225 ?nomSc .
+  ?item wdt:P105 ?taxonRank  # trouver le taxon rank
+
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }  # extraire les ?itemLabel en anglais
+} 
+LIMIT 200
+```
+
+### Trouver les taxons ayant un ID CITES en afficher les URLs des images 
+Cliquer [**ici**](https://tinyurl.com/yxfsxny2) pour exécuter  
+```
+SELECT ?idCITES ?item ?itemLabel ?nomSc ?taxonRank (GROUP_CONCAT(?image) AS ?images)
+WHERE {
+  ?item wdt:P2040 ?idCITES .
+  ?item wdt:P225 ?nomSc .
+  ?item wdt:P105 ?taxonRank  # trouver le taxon rank
+  OPTIONAL { ?item wdt:P18 ?image . }
+  
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "fr" }
+}
+GROUP BY ?idCITES ?item ?itemLabel ?nomSc ?taxonRank
+LIMIT 200
+```
+Notes :
+* Sans le GROUP_CONCAT() le même ID CITES peut apparaître sur plusieurs lignes, dont une pour chaque image associée.
+* Les urls sont donc concaténer dans la même cellule pour éviter ce phénomène.
 
 ### Afficher les espèces ayant un ID CITES mais sans aucune image associée
+Cliquer [**ici**](https://tinyurl.com/y2tr4lxz) pour exécuter    
 ```
 SELECT ?idCITES ?item ?itemLabel ?taxonRank ?nomScientific ?taxonCommonName ?taxonCommonName_lang ?image
 WHERE {
@@ -44,7 +82,6 @@ WHERE {
 ORDER BY ASC (?idCITES)
 LIMIT 200
 ```
-Ouvrir la requête ici : https://tinyurl.com/y2tr4lxz  
 Notes :
 * la requête affiche aussi les noms communs, s'ils existent (mais il faut vérifier pour chaque cas si le nom commun précise uniquement une espèce ou plusieurs ..)
 * la variable, `itemLabel`, représente l'intitulé d'une fiche espèce dans Wikidata (l'étiquette de l'item).  À mon avis, il ne faut pas utiliser `itemLabel` pour faire des recherches car éventuellement moins exacte
@@ -53,7 +90,8 @@ Notes :
 * la requête extrait les noms communs uniquement en anglais ou en français s'ils existent 
 * en générale, il faut préférer le nom scientifique pour faire des recherches sur internet
 
-### Combien d'items ayant un ID CITES manquent des photos?  
+### Combien d'items ayant un ID CITES manquent des photos ?  
+Cliquer [**ici**](https://tinyurl.com/y2qp77ao) pour exécuter  
 ```
 SELECT (COUNT( DISTINCT ?item) as ?count) 
 WHERE {
@@ -65,5 +103,4 @@ WHERE {
  FILTER ( ! BOUND(?image) || isBlank(?image)) 
 } 
 ```
-Ouvrir la requête ici : https://tinyurl.com/y2qp77ao  
 Réponse : **11 901** au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
