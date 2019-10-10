@@ -1,0 +1,46 @@
+# Développement des requêtes SPARQL pour le projet CITES
+
+## Ressources
+
+**SPARQL in 11 minutes** (très bonne intro) :  
+https://www.youtube.com/watch?v=FvGndkpa4K0
+
+**SPARQL Cheat Sheet**  
+http://www.iro.umontreal.ca/~lapalme/ift6281/sparql-1_1-cheat-sheet.pdf
+
+**Wikidata:SPARQL tutorial**  
+https://www.wikidata.org/wiki/Wikidata:SPARQL_tutorial
+
+## Requêtes Utiles
+
+
+### Afficher les espèces ayant un ID CITES mais sans aucune image associée
+Hyperlien pour faire éxecuter : https://tinyurl.com/y2tr4lxz
+```
+SELECT ?idCITES ?item ?itemLabel ?taxonRank ?nomScientific ?taxonCommonName ?taxonCommonName_lang ?image
+WHERE {
+ ?item wdt:P2040 ?idCITES .
+ ?item wdt:P225 ?nomScientific .
+  
+ OPTIONAL { ?item wdt:P105 ?taxonRank . }
+ OPTIONAL { 
+   ?item wdt:P1843 ?taxonCommonName . 
+   FILTER (lang(?taxonCommonName) = "en" || lang(?taxonCommonName) = "fr") .  # restreindre par langue
+   BIND(lang(?taxonCommonName) AS ?taxonCommonName_lang)  # extraire le code langue 
+          }
+ OPTIONAL { ?item wdt:P18 ?image . }
+ 
+ FILTER ( ! BOUND(?image) || isBlank(?image))  # retirer cette ligne pour inclure les items avec images
+ 
+ SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }
+} 
+ORDER BY ASC (?idCITES)
+LIMIT 200
+```
+Notes :
+* il faut préférer le nom scientifique pour faire des recherches internet
+* la requête affiche aussi les noms communs, s'ils existent (mais il faut vérifier pour chaque cas si le nom commun précise uniquement une espèce ou plusieurs ..)
+* la variable, `itemLabel`, représente l'intitulé d'une fiche espèce dans Wikidata (l'étiquette de l'item).  À mon avis, il ne faut pas utiliser `itemLabel` pour faire des recherches car éventuellement moins exacte
+* un ID CITES peut apparaître plusieurs fois dans les résultats s'il possède plusieurs noms communs (`taxonCommonName`).
+* "taxon rank = Q7432" corréspond à une espèce  
+* la requête extrait les noms communs uniquement en anglais ou en français s'ils existent 
