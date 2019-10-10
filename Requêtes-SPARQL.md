@@ -10,7 +10,8 @@ On utilise le language SPARQL pour faire des requêtes sur cette base.
 https://query.wikidata.org/
 * la requête saisie dans la fenêtre interactive est ensuite encodé dans l'url qui peut être ensuite sauvegardé, ou bien transformé pour renvoyer les résultats en format JSON.
 
-**SPARQL in 11 minutes** (très bonne intro) :  
+**SPARQL in 11 minutes**  
+Très bonne intro ; à voir pour comprendre la suite    
 https://www.youtube.com/watch?v=FvGndkpa4K0
 
 **SPARQL Cheat Sheet**  
@@ -40,7 +41,7 @@ WHERE {
 LIMIT 200
 ```
 
-### Trouver les taxons ayant un ID CITES en afficher les URLs des images 
+### Trouver les taxons ayant un ID CITES en affichant les URLs des images 
 Cliquer [**ici**](https://tinyurl.com/yxfsxny2) pour exécuter  
 ```
 SELECT ?idCITES ?item ?itemLabel ?nomSc ?taxonRank (GROUP_CONCAT(?image) AS ?images)
