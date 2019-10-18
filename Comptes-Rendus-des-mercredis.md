@@ -15,6 +15,29 @@ En savoir plus sur :
 * Le [langage Mardown](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet) à utiliser
 * La [liste des emojis](https://gist.github.com/rxaviers/7360908)
 
+## CR de la réunion du 2019-10-16
+Présents : Ientcho / Marine
+
+⋅⋅* Révision de l'issue 9:
+
+La query permettant d'identifier les espèces avec un ID CITES mais dont l'illustration est manquante a été revue.
+=> 11 858 taxons de type espèce n'ont pas d'illustration.
+=> le fichier csv contenant la liste de ces 11 858 espèces a été actualisée et déposée sur le GitHub.
+Bonus: ajouter, au sein de ce fichier, une variable permettant de savoir si l'espèce est une plante / animal (?)
+
+⋅⋅* Identification d'une nouvelle issue a créer: 
+
+Créer une liste de tâches non prioritaires identifiées au fur et à mesure de la réalisation des issues.
+Par exemple lors de la réalisation de l'issue 9 on constate que:
+- 3 fiches Wiki ont un ID CITES mais pas de nom scientifique. Il serait bien d'actualiser ces fiches.
+- 42 fiches Wiki ont un ID CITES alors qu'il ne s'agit d'espèces (ex: sous espèce). 
+
+
+
+
+
+
+
 2019-10-08
 #### :pencil2: To-do Daniela   
 * Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
