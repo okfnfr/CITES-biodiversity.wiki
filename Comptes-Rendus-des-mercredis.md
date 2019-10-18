@@ -38,7 +38,8 @@ Par exemple lors de la réalisation de l'issue 9 on constate que:
 
 
 
-2019-10-08
+## CR de la réunion du 2019-10-08
+
 #### :pencil2: To-do Daniela   
 * Démarrer des tests de rendu de l'API de Wikidata dans une web app Ruby on Rails 
 * Faire un compte-rendu lundi avec l'avancement et les difficultés.
