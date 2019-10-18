@@ -18,14 +18,14 @@ En savoir plus sur :
 ## CR de la réunion du 2019-10-16
 Présents : Ientcho / Marine
 
-⋅⋅* Révision de l'issue 9:
+#### Révision de l'issue 9:
 
 La query permettant d'identifier les espèces avec un ID CITES mais dont l'illustration est manquante a été revue.
 => 11 858 taxons de type espèce n'ont pas d'illustration.
 => le fichier csv contenant la liste de ces 11 858 espèces a été actualisée et déposée sur le GitHub.
 Bonus: ajouter, au sein de ce fichier, une variable permettant de savoir si l'espèce est une plante / animal (?)
 
-⋅⋅* Identification d'une nouvelle issue a créer: 
+#### Identification d'une nouvelle issue a créer: 
 
 Créer une liste de tâches non prioritaires identifiées au fur et à mesure de la réalisation des issues.
 Par exemple lors de la réalisation de l'issue 9 on constate que:
