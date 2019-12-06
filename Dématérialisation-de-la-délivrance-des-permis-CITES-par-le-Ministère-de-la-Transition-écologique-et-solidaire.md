@@ -10,7 +10,7 @@ Les États membres de l’Union européenne n’appliquent pas la CITES elle-mê
 
 Les documents requis pour le passage des spécimens en frontières dépendent de l’annexe à laquelle est inscrite l’espèce considérée
 
-*insert table*
+![delivrance des certificats](https://github.com/okfnfr/CITES-biodiversity/blob/master/img/documents_douanes_CITES.png)
 
 ### Les critères et la délivrance des permis et certificats
 Critères pris en compte pour instruire les permis requis par les règlements CITES
