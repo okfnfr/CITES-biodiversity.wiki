@@ -104,4 +104,26 @@ WHERE {
  FILTER ( ! BOUND(?image) || isBlank(?image)) 
 } 
 ```
+  
 Réponse : **11 901** au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
+    
+### Requêter selon la présence d'une chaîne de caractères dans le nom scientific ainsi que de la présence d'un ID CITES (P2040)
+  
+```
+# Ex: trouver toutes les espèces CITES dont le nom scientific contient la chaîne "panther"
+SELECT ?idCITES ?item ?itemLabel ?nomScientific ?taxonRank
+WHERE {
+  ?item wdt:P2040 ?idCITES .
+  ?item wdt:P225 ?nomScientific .
+  ?item wdt:P105 ?taxonRank  # retourner le taxon rank
+
+  FILTER(CONTAINS(LCASE(?nomScientific), "panther")) # critère de recherche: "panther" (en miniscule)
+        
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "en" }  # extraire les ?itemLabel en anglais
+}
+```
+  
+Notes:
+* La recherche s'effectue sur des chaînes de caractères en miniscule (LCASE)  
+  
+
