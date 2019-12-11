@@ -106,6 +106,16 @@ WHERE {
 ```
   
 Réponse : **11 901** au 1 octobre 2019 (pour les ~19000 espèces qui ont déjà un ID CITES)  
+
+### Entrée Wikidata possédant un identifiant SPECIES+ sans image déclarée
+
+> **11890 entrées Wikidata sur 19993** (presque 60%)
+
+```
+https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3Fvalue%0AWHERE%0A%7B%0A%20%20%20%20%3Fitem%20wdt%3AP2040%20%3Fvalue%20.%0A%20%20%20%20MINUS%20%7B%20%3Fitem%20wdt%3AP18%20%5B%5D%20%7D%20.%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22fr%22%20%7D%0A%7D%0AORDER%20BY%20%3FstreetLabel
+```
+
+* [Lien de la requête](https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3Fvalue%0AWHERE%0A%7B%0A%20%20%20%20%3Fitem%20wdt%3AP2040%20%3Fvalue%20.%0A%20%20%20%20MINUS%20%7B%20%3Fitem%20wdt%3AP18%20%5B%5D%20%7D%20.%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22fr%22%20%7D%0A%7D%0AORDER%20BY%20%3FstreetLabel) 
     
 ### Requêter selon la présence d'une chaîne de caractères dans le nom scientific ainsi que de la présence d'un ID CITES (P2040)
   
