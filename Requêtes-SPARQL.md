@@ -126,4 +126,12 @@ WHERE {
 Notes:
 * La recherche s'effectue sur des chaînes de caractères en miniscule (LCASE)  
   
+### Entrées Wikidata sans carte de répartition
+
+> **18682 résultats**   
+En gros 1 000 entrées sur 20 000 ont une carte de répartition. 
+
+```
+https://query.wikidata.org/#SELECT%20%3Fitem%20%3FitemLabel%20%3Fvalue%0AWHERE%0A%7B%0A%20%20%20%20%3Fitem%20wdt%3AP2040%20%3Fvalue%20.%0A%20%20%20%20MINUS%20%7B%20%3Fitem%20wdt%3AP181%20%5B%5D%20%7D%20.%0A%09SERVICE%20wikibase%3Alabel%20%7B%20bd%3AserviceParam%20wikibase%3Alanguage%20%22fr%22%20%7D%0A%7D%0AORDER%20BY%20%3FstreetLabel
+```
 
